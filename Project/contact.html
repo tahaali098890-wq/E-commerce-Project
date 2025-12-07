@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* Additional form styles */
+    form {
+      max-width: 600px;
+      margin: 20px auto 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    label {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    input, textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+      font-family: Arial, sans-serif;
+      resize: vertical;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      min-height: 120px;
+    }
+
+    button[type="submit"] {
+      background-color: #0077ff;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 6px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button[type="submit"]:hover {
+      background-color: #0056c7;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h1>Contact Us</h1>
+  <p>Have questions? Fill out the form below and we will get back to you as soon as possible.</p>
+
+  <form action="#" method="POST">
+    <div>
+      <label for="name">Full Name *</label>
+      <input type="text" id="name" name="name" placeholder="Your full name" required />
+    </div>
+
+    <div>
+      <label for="email">Email Address *</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required />
+    </div>
+
+    <div>
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="+92 300 1234567" />
+    </div>
+
+    <div>
+      <label for="subject">Subject *</label>
+      <input type="text" id="subject" name="subject" placeholder="Subject of your message" required />
+    </div>
+
+    <div>
+      <label for="message">Message *</label>
+      <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+    </div>
+
+    <button type="submit">Send Message</button>
+  </form>
+</div>
+
+<footer>
+  © 2025 Online Store — All Rights Reserved
+</footer>
+
+</body>
+</html>
